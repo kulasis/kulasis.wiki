@@ -1,0 +1,1 @@
+1. Added primary_serial datatype.  For MySQL, changed auto increment for only primary_serial datatype.
