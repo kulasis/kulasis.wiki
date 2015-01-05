@@ -15,6 +15,7 @@ The schema file is a yaml file.
             db_column_type: varchar, char, int, text, decimal, date, datetime
             db_column_length: 10
             db_column_precision: 3
+            db_column_null: true
             class: Kula\Class
             field_type: text, textarea, date, datetime, checkbox, select, chooser, lookup
             field_size: 10
