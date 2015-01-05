@@ -24,6 +24,6 @@ The schema file is a yaml file.
             lookup: Lookup.Namespace.Lookup
             column_name: "Column Name"
             label_name: "Label Name"
-            label_position: left, right, top, bottom
+            label_position: l, r, t, b
             update_field: Table.Name.FieldName
             
