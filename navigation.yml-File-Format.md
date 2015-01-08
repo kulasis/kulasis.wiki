@@ -1,5 +1,11 @@
 Here is the navigation.yml file format.
 
+    pages:    
+        Portal.Pages.Name:
+            description: "Home Page"
+            display_name: "Home"
+            portal: Core, SIS, Teacher, Student
+            sort: 1
     form_groups:
         Portal.FormGroups.Name:
             description: "Group Description"
@@ -10,7 +16,7 @@ Here is the navigation.yml file format.
         Portal.Forms.Name:
             description: "Form Description"
             display_name: Form Display Name
-            parent: Namespace.Parent
+            parent: Portal.FormGroups.Name
             route: route
             sort: 1
             tabs:
