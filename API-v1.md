@@ -1,23 +1,25 @@
-Connecting with Kula from Web Application:
-
 This is loosely based on OAuth2.  Application ID and Secret configured within Kula.  Kula is expecting the request to originate from a specific hostname and IP (use the returned unauthorized response to help troubleshoot).
 
-POST https://kulasis-test.ocac.edu/api/v1/application/authenticate
-Body: app_id={APP_ID}&app_secret={APP_SECRET}
-Return: Application token
+## Connecting with Kula from Web Application
+
+`POST https://kulasis-test.ocac.edu/api/v1/application/authenticate`
+`Body: app_id={APP_ID}&app_secret={APP_SECRET}`
+`Return: Application token`
 
 All subsequent requests to have the following header for pages requiring an app token:
-AUTHORIZATION Bearer {APPLICATION TOKEN}
+`AUTHORIZATION Bearer {APPLICATION TOKEN}`
 
-Authenticating User:
-POST https://kulasis-test.ocac.edu/api/v1/user/authenticate
-Body: username={USERNAME}&password={PASSWORD}
-Return: User token
+## Authenticating User
+
+`POST https://kulasis-test.ocac.edu/api/v1/user/authenticate`
+`Body: username={USERNAME}&password={PASSWORD}`
+`Return: User token`
 
 All subsequent requests to have the following header for API requiring a user token:
-AUTHORIZATION Bearer {USER TOKEN}
+`AUTHORIZATION Bearer {USER TOKEN}`
 
-Testing a fully authenticated user:
-GET https://kulasis-test.ocac.edu/api/v1/user/authenticate/test
-AUTHORIZATION User Token
-Return: Yay!
+## Testing a fully authenticated user
+
+`GET https://kulasis-test.ocac.edu/api/v1/user/authenticate/test`
+`AUTHORIZATION User Token`
+`Return: Yay!`
