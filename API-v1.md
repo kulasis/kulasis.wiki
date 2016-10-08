@@ -2,7 +2,7 @@ This is loosely based on OAuth2.  Application ID and Secret configured within Ku
 
 ## Connecting with Kula from Web Application
 
-`POST https://kulasis-test.ocac.edu/api/v1/application/authenticate`
+`POST /api/v1/application/authenticate`
 
 `Body: app_id={APP_ID}&app_secret={APP_SECRET}`
 
@@ -13,7 +13,7 @@ All subsequent requests to have the following header for pages requiring an app 
 
 ## Authenticating User
 
-`POST https://kulasis-test.ocac.edu/api/v1/user/authenticate`
+`POST /api/v1/user/authenticate`
 
 `Body: username={USERNAME}&password={PASSWORD}`
 
@@ -24,8 +24,20 @@ All subsequent requests to have the following header for API requiring a user to
 
 ## Testing a fully authenticated user
 
-`GET https://kulasis-test.ocac.edu/api/v1/user/authenticate/test`
+`GET /api/v1/user/authenticate/test`
 
 `AUTHORIZATION User Token`
 
 `Return: Yay!`
+
+## Getting School List
+
+`GET /api/v1/schools`
+
+`AUTHORIZATION Application Token`
+
+## Getting School Term List
+
+`GET /api/v1/school/{school_id}/terms`
+
+`AUTHORIZATION Application Token`
