@@ -41,3 +41,15 @@ All subsequent requests to have the following header for API requiring a user to
 `GET /api/v1/school/{school_abbreviation}/terms`
 
 `AUTHORIZATION Application Token`
+
+## Getting User
+
+`GET /api/v1/user/{user_id}`
+
+`AUTHORIZATION Application Token`
+
+## Getting Current User
+
+`GET /api/v1/user/current`
+
+`AUTHORIZATION User Token`
