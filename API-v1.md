@@ -38,6 +38,6 @@ All subsequent requests to have the following header for API requiring a user to
 
 ## Getting School Term List
 
-`GET /school/{school_abbreviation}/terms`
+`GET /api/v1/school/{school_abbreviation}/terms`
 
 `AUTHORIZATION Application Token`
