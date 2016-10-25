@@ -54,10 +54,10 @@ All subsequent requests to have the following header for API requiring a user to
 
 `AUTHORIZATION Application Token`
 
-* add[Core.Constituent][0][Core.Constituent.LastName] = Last Name of New User (required)
-* add[Core.Constituent][0][Core.Constituent.FirstName] = First Name of New User
-* add[Core.Constituent][0][Core.Constituent.MiddleName] = Middle Name of New User
-* add[Core.User][0][Core.User.Username] = Email address to use as username (required)
+* `add[Core.Constituent][0][Core.Constituent.LastName]` = Last Name of New User (required)
+* `add[Core.Constituent][0][Core.Constituent.FirstName]` = First Name of New User
+* `add[Core.Constituent][0][Core.Constituent.MiddleName]` = Middle Name of New User
+* `add[Core.User][0][Core.User.Username]` = Email address to use as username (required)
 
 * res[Core.Constituent.Address][0][Core.Constituent.Address.Thoroughfare] = Residence Address: Street Address
 * res[Core.Constituent.Address][0][Core.Constituent.Address.Locality] = Residence Address: City
