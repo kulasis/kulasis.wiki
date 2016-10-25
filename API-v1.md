@@ -54,8 +54,9 @@ All subsequent requests to have the following header for API requiring a user to
 
 `AUTHORIZATION Application Token`
 
-* data[Core.Constituent.LastName] = Last Name of New User
-* data[Core.Constituent.FirstName] = First Name of New User
+* add[Core.Constituent][new][Core.Constituent.LastName] = Last Name of New User
+* add[Core.Constituent][new][Core.Constituent.FirstName] = First Name of New User
+* add[Core.User][new][Core.User.Username] = Email address to use as username
 
 ## Getting Current User
 
