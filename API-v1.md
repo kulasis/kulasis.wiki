@@ -62,10 +62,10 @@ All subsequent requests to have the following header for API requiring a user to
 The # sign in the array can be incremented to represent multiple phone numbers being added.  Items start at 0.
 
 * `add[Core.Constituent.Address][#][Core.Constituent.Address.Type]` = Address Type (R, M)
-* `add[Core.Constituent.Address][#][Core.Constituent.Address.Thoroughfare]` = Residence Address: Street Address
-* `add[Core.Constituent.Address][#][Core.Constituent.Address.Locality]` = Residence Address: City
-* `add[Core.Constituent.Address][#][Core.Constituent.Address.AdministrativeArea]` = Residence Address: State
-* `add[Core.Constituent.Address][#][Core.Constituent.Address.PostalCode]` = Residence Address: Zip Code
+* `add[Core.Constituent.Address][#][Core.Constituent.Address.Thoroughfare]` = Street Address
+* `add[Core.Constituent.Address][#][Core.Constituent.Address.Locality]` = City
+* `add[Core.Constituent.Address][#][Core.Constituent.Address.AdministrativeArea]` = State Abbreviation
+* `add[Core.Constituent.Address][#][Core.Constituent.Address.PostalCode]` = Zip Code
 
 * `add[Core.Constituent.Phone][#][Core.Constituent.Phone.Type]` = Phone Type (CEL, HOM, RES, WOR)
 * `add[Core.Constituent.Phone][#][Core.Constituent.Phone.Number]` = Phone Number
