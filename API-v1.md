@@ -48,6 +48,15 @@ All subsequent requests to have the following header for API requiring a user to
 
 `AUTHORIZATION Application Token`
 
+## Create User
+
+`POST /api/v1/user`
+
+`AUTHORIZATION Application Token`
+
+* data[Core.Constituent.LastName] = Last Name of New User
+* data[Core.Constituent.FirstName] = First Name of New User
+
 ## Getting Current User
 
 `GET /api/v1/user/current`
