@@ -81,3 +81,33 @@ The # sign in the array can be incremented to represent multiple items being pas
 `GET /api/v1/user/current`
 
 `AUTHORIZATION User Token`
+
+## Updating Current User
+
+`PUT/PATCH /api/v1/user/current`
+
+`AUTHORIZATION User Token`
+
+Kula will only update the logged in user.
+
+* `edit[Core.Constituent][0][Core.Constituent.LastName]` = Last Name of New User (required)
+* `edit[Core.Constituent][0][Core.Constituent.FirstName]` = First Name of New User
+* `edit[Core.Constituent][0][Core.Constituent.MiddleName]` = Middle Name of New User
+* `edit[Core.User][0][Core.User.Username]` = Email address to use as username (required)
+
+The # sign in the array can be incremented to represent multiple items being passed (flattens what would have been a JSON array).  Items start at 0.
+
+* `add[Core.Constituent.Address][#][Core.Constituent.Address.Type]` = Address Type (R, M)
+* `add[Core.Constituent.Address][#][Core.Constituent.Address.Thoroughfare]` = Street Address
+* `add[Core.Constituent.Address][#][Core.Constituent.Address.Locality]` = City
+* `add[Core.Constituent.Address][#][Core.Constituent.Address.AdministrativeArea]` = State Abbreviation
+* `add[Core.Constituent.Address][#][Core.Constituent.Address.PostalCode]` = Zip Code
+
+* `add[Core.Constituent.Phone][#][Core.Constituent.Phone.Type]` = Phone Type (CEL, HOM, RES, WOR)
+* `add[Core.Constituent.Phone][#][Core.Constituent.Phone.Number]` = Phone Number
+* `add[Core.Constituent.Phone][#][Core.Constituent.Phone.Extension]` = Phone Extension
+(Phone numbers should be unique to type for user.  A person's mobile phone number is their mobile phone number, not mobile and home.)
+
+* `add[Core.Constituent.EmailAddress][#][Core.Constituent.EmailAddress.Type]` = Email Address Type (PER, WRK)  (SCH for OCAC address)
+* `add[Core.Constituent.EmailAddress][#][Core.Constituent.EmailAddress.EmailAddress]` = Email Address
+(Email address should be unique across all users.)
