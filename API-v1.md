@@ -72,7 +72,7 @@ The # sign in the array can be incremented to represent multiple phone numbers b
 * `add[Core.Constituent.Phone][#][Core.Constituent.Phone.Extension]` = Phone Extension
 (Phone numbers should be unique to type for user.  A person's mobile phone number is their mobile phone number, not mobile and home.)
 
-* `add[Core.Constituent.EmailAddress][#][Core.Constituent.EmailAddress.Type]` = Phone Type (CEL, HOM, RES, WOR)
+* `add[Core.Constituent.EmailAddress][#][Core.Constituent.EmailAddress.Type]` = Email Address Type (PER, WRK)  (SCH for OCAC address)
 * `add[Core.Constituent.EmailAddress][#][Core.Constituent.EmailAddress.EmailAddress]` = Email Address
 (Email address should be unique across all users.)
 
