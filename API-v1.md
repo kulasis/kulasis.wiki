@@ -59,7 +59,7 @@ All subsequent requests to have the following header for API requiring a user to
 * `add[Core.Constituent][0][Core.Constituent.MiddleName]` = Middle Name of New User
 * `add[Core.User][0][Core.User.Username]` = Email address to use as username (required)
 
-The # sign in the array can be incremented to represent multiple phone numbers being added.  Items start at 0.
+The # sign in the array can be incremented to represent multiple items being passed (flattens what would have been a JSON array).  Items start at 0.
 
 * `add[Core.Constituent.Address][#][Core.Constituent.Address.Type]` = Address Type (R, M)
 * `add[Core.Constituent.Address][#][Core.Constituent.Address.Thoroughfare]` = Street Address
