@@ -111,3 +111,16 @@ The # sign in the array can be incremented to represent multiple items being pas
 * `add[Core.Constituent.EmailAddress][#][Core.Constituent.EmailAddress.Type]` = Email Address Type (PER, WRK)  (SCH for OCAC address)
 * `add[Core.Constituent.EmailAddress][#][Core.Constituent.EmailAddress.EmailAddress]` = Email Address
 (Email address should be unique across all users.)
+
+## Getting Course List
+
+`GET /api/v1/{org}/{term}/course`
+`GET /api/v1/{org}/{term}/courses`
+
+`AUTHORIZATION Application Token`
+
+## Getting Course Offering
+
+`GET /api/v1/{org}/{term}/course/{section_id}`
+
+`AUTHORIZATION Application Token`
