@@ -115,6 +115,7 @@ The # sign in the array can be incremented to represent multiple items being pas
 ## Getting Course List
 
 `GET /api/v1/{org}/{term}/course`
+
 `GET /api/v1/{org}/{term}/courses`
 
 `AUTHORIZATION Application Token`
