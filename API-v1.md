@@ -126,12 +126,6 @@ The # sign in the array can be incremented to represent multiple items being pas
 
 `AUTHORIZATION Application Token`
 
-## Getting Course Offering
-
-`GET /api/v1/{org}/{term}/course/{section_id}`
-
-`AUTHORIZATION Application Token`
-
 ## Adding Class
 
 `POST /api/v1/student/{student_id}/classes/add/{section_id}`
