@@ -125,3 +125,33 @@ The # sign in the array can be incremented to represent multiple items being pas
 `GET /api/v1/{org}/{term}/course/{section_id}`
 
 `AUTHORIZATION Application Token`
+
+## Getting Course Offering
+
+`GET /api/v1/{org}/{term}/course/{section_id}`
+
+`AUTHORIZATION Application Token`
+
+## Adding Class
+
+`POST /api/v1/student/{student_id}/classes/add/{section_id}`
+
+`AUTHORIZATION User Token`
+
+## Deleting Class
+
+`DELETE /api/v1/student/{student_id}/classes/{class_id}`
+
+`AUTHORIZATION User Token`
+
+## Class List
+
+`GET /api/v1/student/{student_id}/classes`
+
+`AUTHORIZATION User Token`
+
+## Class List for Specific Organization and Term
+
+`GET /api/v1/student/{student_id}/classes/{org}/{term}`
+
+`AUTHORIZATION User Token`
