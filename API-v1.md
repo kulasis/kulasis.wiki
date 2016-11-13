@@ -82,6 +82,12 @@ The # sign in the array can be incremented to represent multiple items being pas
 
 `AUTHORIZATION User Token`
 
+## Getting Current User Children
+
+`GET /api/v1/user/current/children`
+
+`AUTHORIZATION User Token`
+
 ## Updating Current User
 
 `PUT/PATCH /api/v1/user/current`
