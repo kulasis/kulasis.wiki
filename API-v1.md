@@ -88,6 +88,17 @@ The # sign in the array can be incremented to represent multiple items being pas
 
 `AUTHORIZATION User Token`
 
+## Adding Child to Current User
+
+`POST /api/v1/user/current/children/add`
+
+`AUTHORIZATION User Token`
+
+* `add[Core.Constituent][0][Core.Constituent.LastName]` = Last Name of New User (required)
+* `add[Core.Constituent][0][Core.Constituent.FirstName]` = First Name of New User
+* `add[Core.Constituent][0][Core.Constituent.MiddleName]` = Middle Name of New User
+* `add[Core.Constituent.Relationship][0][Core.Constituent.Relationship.Relationship]` = Relationship to logged in user (01 = Mother; 02 = Father; 03 = Step-Mother; 04 = Step-Father; 05 = Foster Mother; 06 = Foster Father; 07 = Guardian)
+
 ## Updating Current User
 
 `PUT/PATCH /api/v1/user/current`
