@@ -166,3 +166,9 @@ The # sign in the array can be incremented to represent multiple items being pas
 `GET /api/v1/student/{student_id}/classes/{org}/{term}`
 
 `AUTHORIZATION User Token`
+
+## Pending Classes List (Cart Contents)
+
+`GET /api/v1/student/current/classes/pending`
+
+`AUTHORIZATION User Token`
