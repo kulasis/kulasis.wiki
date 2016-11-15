@@ -173,4 +173,6 @@ The # sign in the array can be incremented to represent multiple items being pas
 
 `AUTHORIZATION User Token`
 
+Returns nested array with top level as class list.  The inner array for each class lists the charges associated with that class.
+
 Note: It only shows classes that have a start date that is >= today.
