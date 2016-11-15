@@ -172,3 +172,5 @@ The # sign in the array can be incremented to represent multiple items being pas
 `GET /api/v1/student/current/classes/pending`
 
 `AUTHORIZATION User Token`
+
+Note: It only shows classes that have a start date that is >= today.
