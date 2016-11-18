@@ -110,6 +110,7 @@ Kula will only update the logged in user.
 * `edit[Core.Constituent][0][Core.Constituent.LastName]` = Last Name of New User (required)
 * `edit[Core.Constituent][0][Core.Constituent.FirstName]` = First Name of New User
 * `edit[Core.Constituent][0][Core.Constituent.MiddleName]` = Middle Name of New User
+* `edit[Core.User][0][Core.User.Username]` = Email address to use as username (required)
 
 The # sign in the array can be incremented to represent multiple items being passed (flattens what would have been a JSON array).  Items start at 0.
 
