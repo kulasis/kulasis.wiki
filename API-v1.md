@@ -176,3 +176,16 @@ The # sign in the array can be incremented to represent multiple items being pas
 Returns nested array with top level as class list.  The inner array for each class lists the charges associated with that class.
 
 Note: It only shows classes that have a start date that is >= today.
+
+## Process Payment
+
+`GET /api/v1/user/current/payment/process`
+
+`AUTHORIZATION User Token`
+
+Virtual Merchant parameters:
+* cc_number
+* cc_exp_date
+* cc_zip_code
+* cc_address
+* cc_cvv
