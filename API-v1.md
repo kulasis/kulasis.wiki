@@ -186,6 +186,11 @@ Note: It only shows classes that have a start date that is >= today.
 Virtual Merchant parameters:
 * cc_number
 * cc_exp_date
-* cc_zip_code
-* cc_address
 * cc_cvv
+* cc_first_name
+* cc_last_name
+* cc_address
+* cc_address2
+* cc_city
+* cc_zip_code
+* cc_phone
