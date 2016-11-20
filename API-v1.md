@@ -179,7 +179,7 @@ Note: It only shows classes that have a start date that is >= today.
 
 ## Process Payment
 
-`GET /api/v1/billing/user/current/payment/process`
+`GET /api/v1/user/current/payment/process`
 
 `AUTHORIZATION User Token`
 
