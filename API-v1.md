@@ -149,8 +149,8 @@ The # sign in the array can be incremented to represent multiple items being pas
 
 `AUTHORIZATION User Token`
 
-Post Body
-`discount_id={discount_id from array}
+POST Body
+`discount_id={discount_id from array}`
 
 ## Deleting Class
 
