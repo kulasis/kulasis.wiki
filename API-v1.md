@@ -182,7 +182,7 @@ Note: It only shows classes that have a start date that is >= today.
 
 ## Process Payment
 
-`GET /api/v1/user/current/payment/process`
+`POST /api/v1/user/current/payment/process`
 
 `AUTHORIZATION User Token`
 
@@ -197,3 +197,7 @@ Virtual Merchant parameters:
 * cc_city
 * cc_zip_code
 * cc_phone
+
+## Billing Statement
+
+`GET /api/v1/user/current/billing/statement/{org}`
