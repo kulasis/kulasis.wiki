@@ -149,6 +149,9 @@ The # sign in the array can be incremented to represent multiple items being pas
 
 `AUTHORIZATION User Token`
 
+Post Body
+`discount_id={discount_id from array}
+
 ## Deleting Class
 
 `DELETE /api/v1/student/{student_id}/classes/{class_id}`
