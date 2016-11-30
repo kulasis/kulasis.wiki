@@ -186,6 +186,10 @@ Note: It only shows classes that have a start date that is >= today.
 
 `AUTHORIZATION User Token`
 
+add[Core.Billing.Payment][#][Core.Billing.Payment.PaymentMethod] = CREDIT, DEBIT OR CHK
+
+CREDIT or DEBIT then requires the below parameters to be sent.
+
 Virtual Merchant parameters:
 * cc_number
 * cc_exp_date
