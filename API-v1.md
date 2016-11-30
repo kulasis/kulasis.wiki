@@ -186,7 +186,7 @@ Note: It only shows classes that have a start date that is >= today.
 
 `AUTHORIZATION User Token`
 
-add[Core.Billing.Payment][#][Core.Billing.Payment.PaymentMethod] = CREDIT, DEBIT OR CHK
+add[Core.Billing.Payment][0][Core.Billing.Payment.PaymentMethod] = CREDIT, DEBIT OR CHK
 
 CREDIT or DEBIT then requires the below parameters to be sent.
 
