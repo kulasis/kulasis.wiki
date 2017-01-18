@@ -129,6 +129,36 @@ The # sign in the array can be incremented to represent multiple items being pas
 * `add[Core.Constituent.EmailAddress][#][Core.Constituent.EmailAddress.EmailAddress]` = Email Address
 (Email address should be unique across all users.)
 
+## Updating Dependent's Information
+
+`PUT/PATCH /api/v1/student/{student_id}`
+
+`AUTHORIZATION User Token`
+
+(same attributes as Updating Current User call)
+* `edit[Core.Constituent][0][Core.Constituent.BirthDate]` = Birth Date
+* `edit[Core.Constituent][0][Core.Constituent.PreferredName]` = Student's Preferred First Name
+* `edit[Core.Constituent][0][Core.Constituent.Gender]` = Student's Gender
+
+## Updating Dependent's Enrollment Information
+
+`PUT/PATCH /api/v1/student/{student_id}/{org}/{term}`
+
+`AUTHORIZATION User Token`
+
+* `edit[K12.Student.Status][0][K12.Student.Status.MedicalFoodAllergies]` = Food Allergies
+* `edit[K12.Student.Status][0][K12.Student.Status.MedicalAllergies]` = Allergies
+* `edit[K12.Student.Status][0][K12.Student.Status.MedicalLimitations]` = Limitations
+* `edit[K12.Student.Status][0][K12.Student.Status.MedicalMedications]` = Medications
+* `edit[K12.Student.Status][0][K12.Student.Status.MedicalBeavhorial]` = Behavioral
+* `edit[K12.Student.Status][0][K12.Student.Status.MedicalMentalEmotionalSocialHealth]` = Mental, Emotional and Social Health
+* `edit[K12.Student.Status][0][K12.Student.Status.GroupWith]` = Request To Group with Camper
+* `edit[K12.Student.Status][0][K12.Student.Status.Comments]` = Comments
+* `edit[K12.Student.Status][0][K12.Student.Status.School]` = School
+* `edit[K12.Student.Status][0][K12.Student.Status.ShirtSize]` = T-Shirt Size
+* `edit[K12.Student.Status][0][K12.Student.Status.MedicalInsurance]` = Insurance Y/N
+* `edit[K12.Student.Status][0][K12.Student.Status.MedicalPhysician]` = Physician's Name
+
 ## Getting Course List
 
 `GET /api/v1/{org}/{term}/course`
