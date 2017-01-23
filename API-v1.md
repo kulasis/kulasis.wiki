@@ -171,15 +171,15 @@ This endpoint returns all student attributes in the endpoint above as well term-
 
 ## Add Emergency Contact for Student
 
-POST /student/{student_id}/emergency_contact
+`POST /student/{student_id}/emergency_contact`
 
 ## Edit Emergency Contact for Student
 
-PUT/PATCH /student/{student_id}/emergency_contact/{emergency_contact_id}
+`PUT/PATCH /student/{student_id}/emergency_contact/{emergency_contact_id}`
 
 ## Delete Emergency Contact for Student
 
-DELETE /student/{student_id}/emergency_contact/{emergency_contact_id}
+`DELETE /student/{student_id}/emergency_contact/{emergency_contact_id}`
 
 ## Getting Course List
 
