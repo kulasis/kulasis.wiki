@@ -156,26 +156,42 @@ This endpoint returns all student attributes in the endpoint above as well term-
 
 `AUTHORIZATION User Token`
 
-* `edit[K12.Student.Status][0][K12.Student.Status.MedicalFoodAllergies]` = Food Allergies
-* `edit[K12.Student.Status][0][K12.Student.Status.MedicalAllergies]` = Allergies
-* `edit[K12.Student.Status][0][K12.Student.Status.MedicalLimitations]` = Limitations
-* `edit[K12.Student.Status][0][K12.Student.Status.MedicalMedications]` = Medications
-* `edit[K12.Student.Status][0][K12.Student.Status.MedicalBeavhorial]` = Behavioral
-* `edit[K12.Student.Status][0][K12.Student.Status.MedicalMentalEmotionalSocialHealth]` = Mental, Emotional and Social Health
-* `edit[K12.Student.Status][0][K12.Student.Status.GroupWith]` = Request To Group with Camper
-* `edit[K12.Student.Status][0][K12.Student.Status.Comments]` = Comments
-* `edit[K12.Student.Status][0][K12.Student.Status.School]` = School
-* `edit[K12.Student.Status][0][K12.Student.Status.ShirtSize]` = T-Shirt Size
-* `edit[K12.Student.Status][0][K12.Student.Status.MedicalInsurance]` = Insurance Y/N
-* `edit[K12.Student.Status][0][K12.Student.Status.MedicalPhysician]` = Physician's Name
+* `edit[HEd.Student.Status][0][HEd.Student.Status.MedicalFoodAllergies]` = Food Allergies
+* `edit[HEd.Student.Status][0][HEd.Student.Status.MedicalAllergies]` = Allergies
+* `edit[HEd.Student.Status][0][HEd.Student.Status.MedicalLimitations]` = Limitations
+* `edit[HEd.Student.Status][0][HEd.Student.Status.MedicalMedications]` = Medications
+* `edit[HEd.Student.Status][0][HEd.Student.Status.MedicalBeavhorial]` = Behavioral
+* `edit[HEd.Student.Status][0][HEd.Student.Status.MedicalMentalEmotionalSocialHealth]` = Mental, Emotional and Social Health
+* `edit[HEd.Student.Status][0][HEd.Student.Status.GroupWith]` = Request To Group with Camper
+* `edit[HEd.Student.Status][0][HEd.Student.Status.Comments]` = Comments
+* `edit[HEd.Student.Status][0][HEd.Student.Status.School]` = School
+* `edit[HEd.Student.Status][0][HEd.Student.Status.ShirtSize]` = T-Shirt Size
+* `edit[HEd.Student.Status][0][HEd.Student.Status.MedicalInsurance]` = Insurance Y/N
+* `edit[HEd.Student.Status][0][HEd.Student.Status.MedicalPhysician]` = Physician's Name
 
 ## Add Emergency Contact for Student
 
 `POST /student/{student_id}/emergency_contact`
 
+* `add[HEd.Student.EmergencyContact][0][HEd.Student.EmergencyContact.Sort]` = Sort
+* `add[HEd.Student.EmergencyContact][0][HEd.Student.EmergencyContact.Name]` = Name
+* `add[HEd.Student.EmergencyContact][0][HEd.Student.EmergencyContact.Relationship]` = Relationship
+* `add[HEd.Student.EmergencyContact][0][HEd.Student.EmergencyContact.Phone]` = Phone
+* `add[HEd.Student.EmergencyContact][0][HEd.Student.EmergencyContact.Email]` = Email
+* `add[HEd.Student.EmergencyContact][0][HEd.Student.EmergencyContact.EmergencyContact]` = EmergencyContact
+* `add[HEd.Student.EmergencyContact][0][HEd.Student.EmergencyContact.AuthorizedDriver]` = AuthorizedDriver
+
 ## Edit Emergency Contact for Student
 
 `PUT/PATCH /student/{student_id}/emergency_contact/{emergency_contact_id}`
+
+* `edit[HEd.Student.EmergencyContact][0][HEd.Student.EmergencyContact.Sort]` = Sort
+* `edit[HEd.Student.EmergencyContact][0][HEd.Student.EmergencyContact.Name]` = Name
+* `edit[HEd.Student.EmergencyContact][0][HEd.Student.EmergencyContact.Relationship]` = Relationship
+* `edit[HEd.Student.EmergencyContact][0][HEd.Student.EmergencyContact.Phone]` = Phone
+* `edit[HEd.Student.EmergencyContact][0][HEd.Student.EmergencyContact.Email]` = Email
+* `edit[HEd.Student.EmergencyContact][0][HEd.Student.EmergencyContact.EmergencyContact]` = EmergencyContact
+* `edit[HEd.Student.EmergencyContact][0][HEd.Student.EmergencyContact.AuthorizedDriver]` = AuthorizedDriver
 
 ## Delete Emergency Contact for Student
 
