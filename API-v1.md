@@ -169,6 +169,18 @@ This endpoint returns all student attributes in the endpoint above as well term-
 * `edit[K12.Student.Status][0][K12.Student.Status.MedicalInsurance]` = Insurance Y/N
 * `edit[K12.Student.Status][0][K12.Student.Status.MedicalPhysician]` = Physician's Name
 
+## Add Emergency Contact for Student
+
+POST /student/{student_id}/emergency_contact
+
+## Edit Emergency Contact for Student
+
+PUT/PATCH /student/{student_id}/emergency_contact/{emergency_contact_id}
+
+## Delete Emergency Contact for Student
+
+DELETE /student/{student_id}/emergency_contact/{emergency_contact_id}
+
 ## Getting Course List
 
 `GET /api/v1/{org}/{term}/course`
