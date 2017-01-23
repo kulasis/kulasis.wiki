@@ -129,6 +129,16 @@ The # sign in the array can be incremented to represent multiple items being pas
 * `add[Core.Constituent.EmailAddress][#][Core.Constituent.EmailAddress.EmailAddress]` = Email Address
 (Email address should be unique across all users.)
 
+## Getting Student's/Dependent's Information
+
+`GET /api/v1/student/{student_id}`
+
+This endpoint returns all student attributes that are not term-qualified.
+
+`GET /api/v1/student/{student_id}/{org}/{term}`
+
+This endpoint returns all student attributes in the endpoint above as well term-qualified student enrollment attributes.  This endpoint includes emergency contacts/drivers and agreements.
+
 ## Updating Dependent's Information
 
 `PUT/PATCH /api/v1/student/{student_id}`
