@@ -135,7 +135,7 @@ The # sign in the array can be incremented to represent multiple items being pas
 
 This endpoint returns all student attributes that are not term-qualified.
 
-`GET /api/v1/student/{student_id}/{org}/{term}`
+`GET /api/v1/student/{student_id}/enrollment/{org}/{term}`
 
 This endpoint returns all student attributes in the endpoint above as well term-qualified student enrollment attributes.  This endpoint includes emergency contacts/drivers and agreements.
 
@@ -152,7 +152,7 @@ This endpoint returns all student attributes in the endpoint above as well term-
 
 ## Updating Dependent's Enrollment Information
 
-`PUT/PATCH /api/v1/student/{student_id}/{org}/{term}`
+`PUT/PATCH /api/v1/student/{student_id}/enrollment/{org}/{term}`
 
 `AUTHORIZATION User Token`
 
