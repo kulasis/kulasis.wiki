@@ -199,7 +199,7 @@ This endpoint returns all student attributes in the endpoint above as well term-
 
 ## Submit Agreements
 
-`POST /student/{student_id}/{org}/{term}/agreements/{form_id}`
+`POST /student/{student_id}/enrollment/{org}/{term}/agreements/{form_id}`
 
 * `add[HEd.Student.Form][0][HEd.Student.Form.Agree]` = Agree (0 = no, 1 = yes)
 * `add[HEd.Student.Form][0][HEd.Student.Form.CompletedIP]` = IP address of client
