@@ -281,3 +281,6 @@ Virtual Merchant parameters:
 ## Billing Statement
 
 `GET /api/v1/user/current/billing/statement/{org}`
+
+## Get Student Enrollments
+`GET /student/{student_id}/enrollments`
