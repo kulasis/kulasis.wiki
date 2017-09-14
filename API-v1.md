@@ -160,7 +160,7 @@ This endpoint returns all student attributes in the endpoint above as well term-
 * `edit[HEd.Student.Status][0][HEd.Student.Status.MedicalAllergies]` = Allergies
 * `edit[HEd.Student.Status][0][HEd.Student.Status.MedicalLimitations]` = Limitations
 * `edit[HEd.Student.Status][0][HEd.Student.Status.MedicalMedications]` = Medications
-* `edit[HEd.Student.Status][0][HEd.Student.Status.MedicalBeavhorial]` = Behavioral
+* `edit[HEd.Student.Status][0][HEd.Student.Status.MedicalBehavorial]` = Behavioral
 * `edit[HEd.Student.Status][0][HEd.Student.Status.MedicalMentalEmotionalSocialHealth]` = Mental, Emotional and Social Health
 * `edit[HEd.Student.Status][0][HEd.Student.Status.GroupWith]` = Request To Group with Camper
 * `edit[HEd.Student.Status][0][HEd.Student.Status.Comments]` = Comments
