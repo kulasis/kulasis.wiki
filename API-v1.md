@@ -197,6 +197,10 @@ This endpoint returns all student attributes in the endpoint above as well term-
 
 `DELETE /student/{student_id}/emergency_contact/{emergency_contact_id}`
 
+## Get Pending Agreements
+
+`GET /api/v1/user/current/agreements/pending`
+
 ## Submit Agreements
 
 `POST /student/{student_id}/enrollment/{org}/{term}/agreements/{form_id}`
