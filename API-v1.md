@@ -197,9 +197,24 @@ This endpoint returns all student attributes in the endpoint above as well term-
 
 `DELETE /student/{student_id}/emergency_contact/{emergency_contact_id}`
 
-## Get Pending Agreements
+## Get Agreements
 
 `GET /api/v1/user/current/agreements/pending`
+
+`[
+  {
+    'STUDENT_ID':'000000',
+    'ORGANIZATION_ABBREVIATION':'OCAC-CP-AA',
+    'TERM_ABBREVIATION':'FA-17',
+    'FORM_ID':1,
+    'FORM_TEXT':'Text to agree to.',
+    'OPTIONAL':0 (not optional),
+    'FORM_NAME':'Agreement Name',
+    'AGREE':0 (user did not agree to it),
+    'COMPLETED':0 (user did not complete agreement),
+    'COMPLETED_TIMESTAMP':'2017-01-01 00:00:00'
+  }
+]`
 
 ## Submit Agreements
 
