@@ -1,5 +1,10 @@
 This is loosely based on OAuth2.  Application ID and Secret configured within Kula.  Kula is expecting the request to originate from a specific hostname and IP (use the returned unauthorized response to help troubleshoot).
 
+### Contents
+* [Connecting with Kula from Web Application](#connecting-with-kula-from-web-application)
+* [Authenticating User](#authenticating-user)
+* [Testing a fully authenticated user](#testing-a-fully-authenticated-user)
+
 ## Connecting with Kula from Web Application
 
 `POST /api/v1/application/authenticate`
