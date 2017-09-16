@@ -443,13 +443,13 @@ This endpoint adds a class to a user's
 `AUTHORIZATION User Token`
 
 #### Request
-
 POST Body
+
 ```
-discount_id={discount_id from array}&discount_proof={Info to Validate Discount}`
+discount_id={discount_id from array}&discount_proof={Info to Validate Discount}
+```
 
 #### Response
-
 If you successfully add the course to the student, you will receive an HTTP success (200).
 
 ```
