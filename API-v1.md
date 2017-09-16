@@ -4,6 +4,32 @@ This is loosely based on OAuth2.  Application ID and Secret configured within Ku
 * [Connecting with Kula from Web Application](#connecting-with-kula-from-web-application)
 * [Authenticating User](#authenticating-user)
 * [Testing a fully authenticated user](#testing-a-fully-authenticated-user)
+* [Getting School List](#getting-school-list)
+* [Getting School Term List](#getting-school-term-list)
+* [Getting User](#getting-user)
+* [Create User](#create-user)
+* [Getting Current User](#getting-current-user)
+* [Getting Current User Children](#getting-current-user-children)
+* [Adding Child to Current User](#adding-child-to-current-user)
+* [Updating Current User](#updating-current-user)
+* [Getting Student's/Dependent's Information](#getting-studentsdependents-information)
+* [Updating Dependent's Information](#updating-dependents-information)
+* [Updating Dependent's Enrollment Information](#updating-dependents-enrollment-information)
+* [Add Emergency Contact for Student](#add-emergency-contact-for-student)
+* [Edit Emergency Contact for Student](#edit-emergency-contact-for-student)
+* [Delete Emergency Contact for Student](#delete-emergency-contact-for-student)
+* [Get Agreements](#get-agreements)
+* [Submit Agreements](#submit-agreements)
+* [Getting Course List](#getting-course-list)
+* [Getting Course Offering](#getting-course-offering)
+* [Adding Class](#adding-class)
+* [Deleting Class](#deleting-class)
+* [Class List](#class-list)
+* [Class List for Specific Organization and Term](#class-list-for-specific-organization-and-term)
+* [Pending Classes List (Cart Contents)](#pending-classes-list-cart-contents)
+* [Process Payment](#process-payment)
+* [Billing Statement](#billing-statement)
+* [Get Student Enrollments](#get-student-enrollments)
 
 
 ***
@@ -130,6 +156,24 @@ Content-Type: text/html; charset=UTF-8
 `GET /api/v1/schools`
 
 `AUTHORIZATION Application Token`
+
+#### Response
+With a valid application token your response will be returned in a HTTP 200.
+
+```
+HTTP/1.1 200 OK
+Date: Sat, 16 Sep 2017 22:52:45 GMT
+Server: Apache/2.4.18 (Ubuntu)
+Vary: Authorization
+Cache-Control: no-cache, private
+Content-Length: 209
+Connection: close
+Content-Type: application/json
+
+[{"id":"1","name":"Example School","abbreviation":"ORG-ES"},{"id":"2","name":"High School","abbreviation":"ORG-HS"},{"id":"3","name":"Middle School","abbreviation":"ORG-MS"}]
+```
+
+Invalid application token or other failures will be denoted with a unsuccessful HTTP status code with the appropriate description of the error documented in the `WWW-Authenticate` property.
 
 ## Getting School Term List
 
