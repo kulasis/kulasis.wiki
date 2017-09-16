@@ -5,6 +5,10 @@ This is loosely based on OAuth2.  Application ID and Secret configured within Ku
 * [Authenticating User](#authenticating-user)
 * [Testing a fully authenticated user](#testing-a-fully-authenticated-user)
 
+
+***
+
+
 ## Connecting with Kula from Web Application
 
 `POST /api/v1/application/authenticate`
@@ -83,15 +87,29 @@ The # sign in the array can be incremented to represent multiple items being pas
 
 ## Getting Current User
 
-`GET /api/v1/user/current`
-
-`AUTHORIZATION User Token`
+Endpoint: `GET /api/v1/user/current`
+Authorization: User Token
 
 ## Getting Current User Children
 
-`GET /api/v1/user/current/children`
+Endpoint: `GET /api/v1/user/current/children`
+Authorization: User Token
 
-`AUTHORIZATION User Token`
+#### Response
+A successful response will be an HTTP 200 status code. And should look similar to:
+
+```
+HTTP/1.1 200 OK
+Date: Sat, 16 Sep 2017 22:35:18 GMT
+Server: Apache/2.4.18 (Ubuntu)
+Vary: Authorization
+Cache-Control: no-cache, private
+Content-Length: 101
+Connection: close
+Content-Type: application/json
+
+[{"CONSTITUENT_ID":"1234","LAST_NAME":"Smith","FIRST_NAME":"John","PERMANENT_NUMBER":"09876"}]
+```
 
 ## Adding Child to Current User
 
@@ -106,9 +124,8 @@ The # sign in the array can be incremented to represent multiple items being pas
 
 ## Updating Current User
 
-`PUT/PATCH /api/v1/user/current`
-
-`AUTHORIZATION User Token`
+Endpoint: `PUT/PATCH /api/v1/user/current`
+Authorization: User token
 
 Kula will only update the logged in user.
 
@@ -133,6 +150,22 @@ The # sign in the array can be incremented to represent multiple items being pas
 * `add[Core.Constituent.EmailAddress][#][Core.Constituent.EmailAddress.Type]` = Email Address Type (PER, WRK)  (SCH for OCAC address)
 * `add[Core.Constituent.EmailAddress][#][Core.Constituent.EmailAddress.EmailAddress]` = Email Address
 (Email address should be unique across all users.)
+
+#### Response
+A successful response should return an HTTP 200.
+
+```
+HTTP/1.1 200 OK
+Date: Sun, 27 Nov 2016 22:29:33 GMT
+Server: Apache
+Vary: Authorization
+Cache-Control: no-cache
+Content-Length: 10
+Connection: close
+Content-Type: application/json
+
+"Updated."
+```
 
 ## Getting Student's/Dependent's Information
 
