@@ -35,7 +35,7 @@ Content-Type: application/json
 {"token":"<valid-application-token>"}
 ```
 
-If you have invalid Kula API keys, the response will come back as an Unauthorized (401) call. In the `WWW-Authenicate` key you will see the reason for the failure.
+If you have invalid Kula API keys, the response will come back as an Unauthorized (401) call. In the `WWW-Authenicate` property you will see the reason for the failure.
 
 ```
 HTTP/1.1 401 Unauthorized
@@ -75,7 +75,7 @@ Content-Type: application/json
 {"user_id":"1234","token":"<valid-user-token>"}
 ```
 
-If you have an issue with the application token or information in your request (such as header values, etc.) you will receive a Unauthorized (401).
+If you have an issue with the application token or information in your request (such as header values, etc.) you will receive a Unauthorized (401). Description on the failure is denoted in the `WWW-Authenticate` property.
 
 ```
 HTTP/1.1 401 Unauthorized
@@ -95,7 +95,35 @@ Content-Type: text/html; charset=UTF-8
 
 `AUTHORIZATION User Token`
 
-`Return: Yay!`
+#### Response
+Assuming you have correctly received a valid user token, hitting this endpoint will return an HTTP 200.
+
+```
+HTTP/1.1 200 OK
+Date: Sat, 16 Sep 2017 22:50:31 GMT
+Server: Apache/2.4.18 (Ubuntu)
+Vary: Authorization
+Cache-Control: no-cache, private
+Content-Length: 17
+Connection: close
+Content-Type: application/json
+
+{"status":"yay!"}
+```
+
+If you have an incorrect user token (or it has expired) you will receive a Unauthorized (401). This is denoted in the `WWW-Authenticate` property.
+
+```
+HTTP/1.1 401 Unauthorized
+Date: Sat, 16 Sep 2017 22:51:18 GMT
+Server: Apache/2.4.18 (Ubuntu)
+Vary: Authorization
+Cache-Control: no-cache, private
+WWW-Authenticate: Invalid User.
+Content-Length: 0
+Connection: close
+Content-Type: text/html; charset=UTF-8
+```
 
 ## Getting School List
 
