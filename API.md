@@ -1,3 +1,5 @@
+_Version: 1.0.0_
+
 This is loosely based on OAuth2.  Application ID and Secret configured within Kula.  Kula is expecting the request to originate from a specific hostname and IP (use the returned unauthorized response to help troubleshoot).
 
 ### Contents
