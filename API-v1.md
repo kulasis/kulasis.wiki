@@ -20,6 +20,34 @@ This is loosely based on OAuth2.  Application ID and Secret configured within Ku
 All subsequent requests to have the following header for pages requiring an app token:
 `AUTHORIZATION Bearer {APPLICATION TOKEN}`
 
+#### Response
+A successful response will return with an HTTP status code of 200 with the appropriate token.
+
+```
+HTTP/1.1 200 OK
+Date: Sat, 16 Sep 2017 22:35:01 GMT
+Server: Apache/2.4.18 (Ubuntu)
+Cache-Control: no-cache, private
+Content-Length: 42
+Connection: close
+Content-Type: application/json
+
+{"token":"<valid-application-token>"}
+```
+
+If you have invalid Kula API keys, the response will come back as an Unauthorized (401) call. In the `WWW-Authenicate` key you will see the reason for the failure.
+
+```
+HTTP/1.1 401 Unauthorized
+Date: Sat, 16 Sep 2017 22:46:49 GMT
+Server: Apache/2.4.18 (Ubuntu)
+Cache-Control: no-cache, private
+WWW-Authenticate: Invalid API Key, Host, and IP combination. IP: x.x.x.x Host: yourhost.example.com
+Content-Length: 0
+Connection: close
+Content-Type: text/html; charset=UTF-8
+```
+
 ## Authenticating User
 
 `POST /api/v1/user/authenticate`
@@ -30,6 +58,36 @@ All subsequent requests to have the following header for pages requiring an app 
 
 All subsequent requests to have the following header for API requiring a user token:
 `AUTHORIZATION Bearer {USER TOKEN}`
+
+#### Response
+If you make the call successfully, you will see an HTTP 200.
+
+```
+HTTP/1.1 200 OK
+Date: Sat, 16 Sep 2017 22:35:04 GMT
+Server: Apache/2.4.18 (Ubuntu)
+Vary: Authorization
+Cache-Control: no-cache, private
+Content-Length: 66
+Connection: close
+Content-Type: application/json
+
+{"user_id":"1234","token":"<valid-user-token>"}
+```
+
+If you have an issue with the application token or information in your request (such as header values, etc.) you will receive a Unauthorized (401).
+
+```
+HTTP/1.1 401 Unauthorized
+Date: Sat, 16 Sep 2017 22:48:36 GMT
+Server: Apache/2.4.18 (Ubuntu)
+Vary: Authorization
+Cache-Control: no-cache, private
+WWW-Authenticate: Invalid API Key, Host, and IP combination. IP: x.x.x.x Host: yourhost.example.com
+Content-Length: 0
+Connection: close
+Content-Type: text/html; charset=UTF-8
+```
 
 ## Testing a fully authenticated user
 
