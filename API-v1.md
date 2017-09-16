@@ -183,6 +183,29 @@ Invalid application token or other failures will be denoted with a unsuccessful 
 
 `AUTHORIZATION Application Token`
 
+#### Response
+A successful response should include a 200 HTTP status code. The array returned in to the response will include `n` number of term values for the school included in Kula.
+
+```
+HTTP/1.1 200 OK
+Date: Wed, 19 Apr 2017 02:46:32 GMT
+Server: Apache
+Vary: Authorization
+Cache-Control: no-cache
+Content-Length: 6276
+Connection: close
+Content-Type: application/json
+
+[
+{"id":"1","name":"Summer 2000","abbreviation":"SU-00","start_date":"2000-06-13","end_date":"2000-08-22"},{"id":"2","name":"Fall 2000","abbreviation":"FA-00","start_date":"2000-09-19","end_date":"2000-12-01"},
+...
+]
+```
+
+An invalid school abbreviation will return with a 200, but the array will be empty.
+
+An invalid application token will return with an unauthorized (401) and the `WWW-Authenticate` property with include the necessary description of the failure.
+
 ## Getting User
 
 `GET /api/v1/user/{user_id}`
