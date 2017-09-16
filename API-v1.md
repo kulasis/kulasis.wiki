@@ -394,7 +394,10 @@ This endpoint returns all student attributes in the endpoint above as well term-
 
 `GET /api/v1/user/current/agreements/pending`
 
-`[
+#### Response
+
+```
+[
   {
     'STUDENT_ID':'000000',
     'ORGANIZATION_ABBREVIATION':'OCAC-CP-AA',
@@ -407,7 +410,8 @@ This endpoint returns all student attributes in the endpoint above as well term-
     'COMPLETED':0 (user did not complete agreement),
     'COMPLETED_TIMESTAMP':'2017-01-01 00:00:00'
   }
-]`
+]
+```
 
 ## Submit Agreements
 
@@ -432,19 +436,59 @@ This endpoint returns all student attributes in the endpoint above as well term-
 
 ## Adding Class
 
+This endpoint adds a class to a user's 
+
 `POST /api/v1/student/{student_id}/classes/add/{section_id}`
 
 `AUTHORIZATION User Token`
 
+#### Request
+
 POST Body
-`discount_id={discount_id from array}&`
-`discount_proof={Info to Validate Discount}`
+```
+discount_id={discount_id from array}&discount_proof={Info to Validate Discount}`
+
+#### Response
+
+If you successfully add the course to the student, you will receive an HTTP success (200).
+
+```
+HTTP/1.1 200 OK
+Date: Mon, 28 Nov 2016 03:29:41 GMT
+Server: Apache
+Vary: Authorization
+Cache-Control: no-cache
+Content-Length: 7
+Connection: close
+Content-Type: application/json
+
+"32855"
+```
 
 ## Deleting Class
+
+This endpoint removes the associated student from the class (section id).
 
 `DELETE /api/v1/student/{student_id}/classes/{class_id}`
 
 `AUTHORIZATION User Token`
+
+If you successfully remove a class from the student, you will receive a successful HTTP response (200).
+
+#### Response
+
+```
+HTTP/1.1 200 OK
+Date: Mon, 28 Nov 2016 04:13:36 GMT
+Server: Apache
+Vary: Authorization
+Cache-Control: no-cache
+Content-Length: 4
+Connection: close
+Content-Type: application/json
+
+null
+```
 
 ## Class List
 
