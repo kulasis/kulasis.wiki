@@ -361,6 +361,7 @@ This endpoint returns all student attributes in the endpoint above as well term-
 * `edit[HEd.Student.Status][0][HEd.Student.Status.ShirtSize]` = T-Shirt Size
 * `edit[HEd.Student.Status][0][HEd.Student.Status.MedicalInsurance]` = Insurance Y/N
 * `edit[HEd.Student.Status][0][HEd.Student.Status.MedicalPhysician]` = Physician's Name
+* `edit[HEd.Student.Status][0][HEd.Student.Status.Grade]` = Grade
 
 ## Add Emergency Contact for Student
 
