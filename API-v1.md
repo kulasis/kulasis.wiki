@@ -365,7 +365,7 @@ This endpoint returns all student attributes in the endpoint above as well term-
 
 ## Add Emergency Contact for Student
 
-`POST /student/{student_id}/emergency_contact`
+`POST /api/v1/student/{student_id}/emergency_contact`
 
 * `add[HEd.Student.EmergencyContact][0][HEd.Student.EmergencyContact.Sort]` = Sort
 * `add[HEd.Student.EmergencyContact][0][HEd.Student.EmergencyContact.Name]` = Name
@@ -377,7 +377,7 @@ This endpoint returns all student attributes in the endpoint above as well term-
 
 ## Edit Emergency Contact for Student
 
-`PUT/PATCH /student/{student_id}/emergency_contact/{emergency_contact_id}`
+`PUT/PATCH /api/v1/student/{student_id}/emergency_contact/{emergency_contact_id}`
 
 * `edit[HEd.Student.EmergencyContact][0][HEd.Student.EmergencyContact.Sort]` = Sort
 * `edit[HEd.Student.EmergencyContact][0][HEd.Student.EmergencyContact.Name]` = Name
@@ -389,7 +389,7 @@ This endpoint returns all student attributes in the endpoint above as well term-
 
 ## Delete Emergency Contact for Student
 
-`DELETE /student/{student_id}/emergency_contact/{emergency_contact_id}`
+`DELETE /api/v1/student/{student_id}/emergency_contact/{emergency_contact_id}`
 
 ## Get Agreements
 
@@ -416,7 +416,7 @@ This endpoint returns all student attributes in the endpoint above as well term-
 
 ## Submit Agreements
 
-`POST /student/{student_id}/enrollment/{org}/{term}/agreements/{form_id}`
+`POST /api/v1/student/{student_id}/enrollment/{org}/{term}/agreements/{form_id}`
 
 * `add[HEd.Student.Form][0][HEd.Student.Form.Agree]` = Agree (0 = no, 1 = yes)
 * `add[HEd.Student.Form][0][HEd.Student.Form.CompletedIP]` = IP address of client
@@ -540,4 +540,4 @@ Virtual Merchant parameters:
 `GET /api/v1/user/current/billing/statement/{org}`
 
 ## Get Student Enrollments
-`GET /student/{student_id}/enrollments`
+`GET /api/v1/student/{student_id}/enrollments`
