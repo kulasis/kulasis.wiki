@@ -32,6 +32,7 @@ This is loosely based on OAuth2.  Application ID and Secret configured within Ku
 * [Process Payment](#process-payment)
 * [Billing Statement](#billing-statement)
 * [Get Student Enrollments](#get-student-enrollments)
+* [Get Student Grades](#get-student-grades)
 
 
 ***
