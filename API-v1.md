@@ -154,6 +154,31 @@ Connection: close
 Content-Type: text/html; charset=UTF-8
 ```
 
+## Getting Lookup Table
+
+`GET /api/v1/lookup/{lookup_table}`
+
+`AUTHORIZATION Application Token`
+
+Lookup tables:
+Gender: Constituent.Gender
+Identified Gender: Constituent.IdentifiedGender
+
+#### Response
+With a valid application token your response will be returned in a HTTP 200.
+
+```
+HTTP/1.1 200 OK
+Date: Sat, 16 Sep 2017 22:52:45 GMT
+Server: Apache/2.4.18 (Ubuntu)
+Vary: Authorization
+Cache-Control: no-cache, private
+Content-Length: 209
+Connection: close
+Content-Type: application/json
+
+```
+
 ## Getting School List
 
 `GET /api/v1/schools`
