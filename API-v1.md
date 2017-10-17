@@ -248,6 +248,8 @@ An invalid application token will return with an unauthorized (401) and the `WWW
 * `add[Core.Constituent][0][Core.Constituent.LastName]` = Last Name of New User (required)
 * `add[Core.Constituent][0][Core.Constituent.FirstName]` = First Name of New User
 * `add[Core.Constituent][0][Core.Constituent.MiddleName]` = Middle Name of New User
+* `add[Core.Constituent][0][Core.Constituent.Gender]` = Gender New User (Lookup: Constituent.Gender)
+* `add[Core.Constituent][0][Core.Constituent.IdentifiedGender]` = Identified Gender New User (Lookup: Constituent.IdentifiedGender)
 * `add[Core.User][0][Core.User.Username]` = Email address to use as username (required)
 
 The # sign in the array can be incremented to represent multiple items being passed (flattens what would have been a JSON array).  Items start at 0.
@@ -314,6 +316,8 @@ Kula will only update the logged in user.
 * `edit[Core.Constituent][0][Core.Constituent.LastName]` = Last Name of New User (required)
 * `edit[Core.Constituent][0][Core.Constituent.FirstName]` = First Name of New User
 * `edit[Core.Constituent][0][Core.Constituent.MiddleName]` = Middle Name of New User
+* `edit[Core.Constituent][0][Core.Constituent.Gender]` = Gender New User (Lookup: Constituent.Gender)
+* `edit[Core.Constituent][0][Core.Constituent.IdentifiedGender]` = Identified Gender New User (Lookup: Constituent.IdentifiedGender)
 * `edit[Core.User][0][Core.User.Username]` = Email address to use as username (required)
 
 The # sign in the array can be incremented to represent multiple items being passed (flattens what would have been a JSON array).  Items start at 0.
@@ -368,7 +372,8 @@ This endpoint returns all student attributes in the endpoint above as well term-
 (same attributes as Updating Current User call)
 * `edit[Core.Constituent][0][Core.Constituent.BirthDate]` = Birth Date
 * `edit[Core.Constituent][0][Core.Constituent.PreferredName]` = Student's Preferred First Name
-* `edit[Core.Constituent][0][Core.Constituent.Gender]` = Student's Gender
+* `edit[Core.Constituent][0][Core.Constituent.Gender]` = Student's Gender (Lookup: Constituent.Gender)
+* `edit[Core.Constituent][0][Core.Constituent.IdentifiedGender]` = Identified Gender New User (Lookup: Constituent.IdentifiedGender)
 
 ## Updating Dependent's Enrollment Information
 
