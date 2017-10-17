@@ -6,6 +6,7 @@ This is loosely based on OAuth2.  Application ID and Secret configured within Ku
 * [Connecting with Kula from Web Application](#connecting-with-kula-from-web-application)
 * [Authenticating User](#authenticating-user)
 * [Testing a fully authenticated user](#testing-a-fully-authenticated-user)
+* [Getting Lookup Table Values](#getting-lookup-table)
 * [Getting School List](#getting-school-list)
 * [Getting School Term List](#getting-school-term-list)
 * [Getting User](#getting-user)
