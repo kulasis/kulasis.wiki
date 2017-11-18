@@ -525,6 +525,8 @@ null
 
 ## Class List
 
+This returns a list of all future classes for the user. This is regardless of the organization or term.
+
 `GET /api/v1/student/{student_id}/classes`
 
 `AUTHORIZATION User Token`
