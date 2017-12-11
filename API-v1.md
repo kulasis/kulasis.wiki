@@ -577,4 +577,4 @@ Virtual Merchant parameters:
 `GET /api/v1/student/{student_id}/enrollments`
 
 ## Get Student Grades
-`GET /student/{student_id}/grades/{org}/{term}`
+`GET /api/v1/student/{student_id}/grades/{org}/{term}`
