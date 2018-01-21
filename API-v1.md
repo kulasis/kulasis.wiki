@@ -383,7 +383,7 @@ This endpoint returns all student attributes in the endpoint above as well term-
 * `edit[HEd.Student][0][HEd.Student.GroupWith]` = Request To Group with Camper
 * `edit[HEd.Student][0][HEd.Student.Comments]` = Comments
 * `edit[HEd.Student][0][HEd.Student.School]` = School
-* `edit[HEd.Student][0][HEd.Student.ShirtSize]` = T-Shirt Size
+* `edit[HEd.Student][0][HEd.Student.ShirtSize]` = T-Shirt Size (Lookup: HEd.Student.ShirtSize)
 * `edit[HEd.Student][0][HEd.Student.MedicalInsurance]` = Insurance Y/N
 * `edit[HEd.Student][0][HEd.Student.MedicalPhysician]` = Physician's Name
 
