@@ -374,6 +374,18 @@ This endpoint returns all student attributes in the endpoint above as well term-
 * `edit[Core.Constituent][0][Core.Constituent.PreferredName]` = Student's Preferred First Name
 * `edit[Core.Constituent][0][Core.Constituent.Gender]` = Student's Gender (Lookup: Constituent.Gender)
 * `edit[Core.Constituent][0][Core.Constituent.IdentifiedGender]` = Identified Gender New User (Lookup: Constituent.IdentifiedGender)
+* `edit[HEd.Student][0][HEd.Student.MedicalFoodAllergies]` = Food Allergies
+* `edit[HEd.Student][0][HEd.Student.MedicalAllergies]` = Allergies
+* `edit[HEd.Student][0][HEd.Student.MedicalLimitations]` = Limitations
+* `edit[HEd.Student][0][HEd.Student.MedicalMedications]` = Medications
+* `edit[HEd.Student][0][HEd.Student.MedicalBehavioral]` = Behavioral
+* `edit[HEd.Student][0][HEd.Student.MedicalMentalEmotionalSocialHealth]` = Mental, Emotional and Social Health
+* `edit[HEd.Student][0][HEd.Student.GroupWith]` = Request To Group with Camper
+* `edit[HEd.Student][0][HEd.Student.Comments]` = Comments
+* `edit[HEd.Student][0][HEd.Student.School]` = School
+* `edit[HEd.Student][0][HEd.Student.ShirtSize]` = T-Shirt Size
+* `edit[HEd.Student][0][HEd.Student.MedicalInsurance]` = Insurance Y/N
+* `edit[HEd.Student][0][HEd.Student.MedicalPhysician]` = Physician's Name
 
 ## Updating Dependent's Enrollment Information
 
@@ -381,18 +393,6 @@ This endpoint returns all student attributes in the endpoint above as well term-
 
 `AUTHORIZATION User Token`
 
-* `edit[HEd.Student.Status][0][HEd.Student.Status.MedicalFoodAllergies]` = Food Allergies
-* `edit[HEd.Student.Status][0][HEd.Student.Status.MedicalAllergies]` = Allergies
-* `edit[HEd.Student.Status][0][HEd.Student.Status.MedicalLimitations]` = Limitations
-* `edit[HEd.Student.Status][0][HEd.Student.Status.MedicalMedications]` = Medications
-* `edit[HEd.Student.Status][0][HEd.Student.Status.MedicalBehavioral]` = Behavioral
-* `edit[HEd.Student.Status][0][HEd.Student.Status.MedicalMentalEmotionalSocialHealth]` = Mental, Emotional and Social Health
-* `edit[HEd.Student.Status][0][HEd.Student.Status.GroupWith]` = Request To Group with Camper
-* `edit[HEd.Student.Status][0][HEd.Student.Status.Comments]` = Comments
-* `edit[HEd.Student.Status][0][HEd.Student.Status.School]` = School
-* `edit[HEd.Student.Status][0][HEd.Student.Status.ShirtSize]` = T-Shirt Size
-* `edit[HEd.Student.Status][0][HEd.Student.Status.MedicalInsurance]` = Insurance Y/N
-* `edit[HEd.Student.Status][0][HEd.Student.Status.MedicalPhysician]` = Physician's Name
 * `edit[HEd.Student.Status][0][HEd.Student.Status.Grade]` = Grade
 
 ## Add Emergency Contact for Student
