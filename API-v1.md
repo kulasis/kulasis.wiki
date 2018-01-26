@@ -384,6 +384,7 @@ This endpoint returns all student attributes in the endpoint above as well term-
 * `edit[HEd.Student][0][HEd.Student.Comments]` = Comments
 * `edit[HEd.Student][0][HEd.Student.School]` = School
 * `edit[HEd.Student][0][HEd.Student.ShirtSize]` = T-Shirt Size (Lookup: HEd.Student.ShirtSize)
+* `edit[HEd.Student][0][HEd.Student.Grade]` = Grade (Lookup: HEd.Student.Enrollment.Grade) (Grade to be copied to HEd.Student.Status.Grade upon creation of StudentStatus record.)
 * `edit[HEd.Student][0][HEd.Student.MedicalInsurance]` = Insurance Y/N
 * `edit[HEd.Student][0][HEd.Student.MedicalPhysician]` = Physician's Name
 
