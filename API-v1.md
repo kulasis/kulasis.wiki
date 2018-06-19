@@ -480,7 +480,8 @@ This endpoint adds a class to a user's
 POST Body
 
 ```
-discount_id={discount_id from array}&discount_proof={Info to Validate Discount}
+discount_id={discount_id from array}&discount_proof={Info to Validate Discount}&marketing_referrer={Lookup: HEd.Schedule.MarketingReferrer}&marketing_referrer_other={Entered marketing referrer}
+
 ```
 
 #### Response
